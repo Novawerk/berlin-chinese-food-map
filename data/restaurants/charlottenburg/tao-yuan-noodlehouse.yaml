@@ -11,7 +11,4 @@ latitude: 52.5139777
 longitude: 13.3047276
 placeId: ChIJ-T1kbY9RqEcRhVBmB_3gq9M
 
-hasDiscount: true
-discountInfo:
-  zh: "指定面加3欧得第二份｜点心8折｜茶1.9欧续杯"
-  en: "Selected noodles: second serving for €3 extra; dim sum/snacks 20% off; homemade iced tea €1.90 with unlimited refills"
+hasDiscount: false

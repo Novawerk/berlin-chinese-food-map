@@ -13,3 +13,8 @@ chain:
   brand: Xi Mian Hand-Pulled Noodles
   branch: Pberg
 placeId: ChIJt9k5t-ZRqEcRj8LQaRdEd8U
+hasDiscount: true
+discountInfo:
+  zh: "满12欧赠饮料或前菜，不叠加"
+  en: "Spend €12 or more for one free drink or starter; cannot be combined with other in-store offers"
+discountUrl: "https://www.pinwo.de/zh/coupon/xi-mian-pberg-spend12-2026-11"

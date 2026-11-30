@@ -1,0 +1,15 @@
+name:
+  en: "Chongqing-Nudeln Gesundbrunnen"
+  zh: "碗里香 Gesundbrunnen"
+tags:
+  - SICHUAN
+  - NOODLES
+  - DIM_SUM
+address:
+  addressLine1: "Badstraße 4"
+  addressLine2: "Gesundbrunnen-Center"
+  postalCode: "13357"
+  district: Gesundbrunnen
+latitude: 52.549782400000005
+longitude: 13.3875841
+# Branch opening confirmed by user on 2026-11-03; dedicated Place ID unverified.

@@ -15,3 +15,4 @@ hasDiscount: true
 discountInfo:
   zh: "菜品满50欧减10欧，限现金"
   en: "€10 off food orders of €50 or more; cash only, drinks excluded"
+discountUrl: "https://www.pinwo.de/zh/coupon/dPMI81pVLLxTzv3mrSm5c"
