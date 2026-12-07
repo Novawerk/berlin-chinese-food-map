@@ -22,5 +22,6 @@ placeId: ChIJvaQ5_PlQqEcRFcVmJ9C-3PE
 
 hasDiscount: true
 discountInfo:
-  zh: "菜品满30欧减10欧"
-  en: "€10 off food orders of €30 or more; drinks excluded"
+  zh: "周一至五菜品满30欧减10欧，不叠加"
+  en: "€10 off food orders of €30 or more, Monday–Friday only; drinks excluded, not combinable with other offers"
+discountUrl: "https://www.pinwo.de/zh/coupon/m_jo-a7y0oJtbGa7wduxK"

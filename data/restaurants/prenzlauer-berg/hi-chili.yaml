@@ -11,3 +11,9 @@ address:
 latitude: 52.5310471
 longitude: 13.4101305
 placeId: ChIJX3BiFepRqEcR9vwfVIXkf5A
+
+hasDiscount: true
+discountInfo:
+  zh: "午市堂食现金，两碗主食面较低价半价"
+  en: "Lunch dine-in, cash only: order two main noodle bowls and get the cheaper half price; snacks excluded"
+discountUrl: "https://www.pinwo.de/zh/coupon/advent-2026-hi-chili"
