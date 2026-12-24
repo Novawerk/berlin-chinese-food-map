@@ -13,3 +13,9 @@ chain:
   brand: Shaniu‘s House of Noodles
   branch: Fhain
 placeId: ChIJ_YSORDhPqEcR8fVGp0zu94o
+
+hasDiscount: true
+discountInfo:
+  zh: "15:00–21:30 发帖或双平台关注，石锅拌饭或石锅面6.90欧"
+  en: "15:00–21:30, stone-pot bibimbap or noodles for €6.90 with a post on Xiaohongshu, TikTok or Instagram, or by following the shop on both Instagram and TikTok"
+discountUrl: "https://www.pinwo.de/zh/coupon/advent-2026-shaniu-fhain"

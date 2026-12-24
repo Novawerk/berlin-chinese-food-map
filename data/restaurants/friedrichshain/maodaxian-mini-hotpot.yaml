@@ -11,3 +11,9 @@ address:
 latitude: 52.5098601
 longitude: 13.4584179
 placeId: ChIJQUQBmNJPqEcRUCj2WEAOYn4
+
+hasDiscount: true
+discountInfo:
+  zh: "两人同行点两碗满30欧减6欧，每日30张"
+  en: "Two diners ordering two bowls get €6 off €30 or more, 30 coupons daily"
+discountUrl: "https://www.pinwo.de/zh/coupon/advent-2026-maodaxian"

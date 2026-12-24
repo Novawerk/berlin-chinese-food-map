@@ -13,3 +13,9 @@ chain:
   brand: Ten Seconds Yunnan Rice Noodle
   branch: Charlottenburg
 placeId: ChIJJ1iVS05RqEcRADA4Cm7jPEQ
+
+hasDiscount: true
+discountInfo:
+  zh: "满50欧整单85折，限量50张"
+  en: "15% off the entire bill from €50, limited to 50 coupons"
+discountUrl: "https://www.pinwo.de/zh/coupon/advent-2026-ten-seconds"

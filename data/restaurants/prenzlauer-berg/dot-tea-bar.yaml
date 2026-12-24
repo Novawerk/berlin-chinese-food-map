@@ -18,3 +18,9 @@ editorialNote:
   zh: 功夫茶｜茶配小食｜白天茶夜酒
   en: ""
 placeId: ChIJq_myA8lTqEcRW5KWBJPA-pQ
+
+hasDiscount: true
+discountInfo:
+  zh: "现金支付9折，限量50张"
+  en: "10% off cash payments, limited to 50 coupons"
+discountUrl: "https://www.pinwo.de/zh/coupon/advent-2026-dot-tea-bar"

@@ -18,3 +18,5 @@ editorialNote:
   en: ""
 phone: "+49 30 22183950"
 placeId: ChIJ_ck298hRqEcRi-TOdMtNGhI
+# Hidden 2026-12-24: Google Places confirmed CLOSED_PERMANENTLY at Sprengelstraße 15.
+hidden: true
