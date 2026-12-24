@@ -1,0 +1,18 @@
+name:
+  en: Yum Cha
+  zh: YumCha
+tags:
+  - TEA_HOUSE
+address:
+  addressLine1: Wundtstraße 24
+  postalCode: "14059"
+  district: Charlottenburg
+latitude: 52.5111395
+longitude: 13.2923238
+placeId: ChIJfzNzpFlRqEcReqiTXa6jLqI
+
+hasDiscount: true
+discountInfo:
+  zh: "指定两款拿铁任选一杯半价，每人限领一次"
+  en: "Half off one hojicha latte or camellia orange oat latte, one claim per person"
+discountUrl: "https://www.pinwo.de/zh/coupon/advent-2026-yumcha"

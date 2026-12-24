@@ -13,3 +13,9 @@ chain:
   brand: Lu Kitchen
   branch: Fhain
 placeId: ChIJqdMeJrFPqEcRKfih3E1gFBA
+
+hasDiscount: true
+discountInfo:
+  zh: "仅东店蜜汁鸡腿饭9.90欧，限量50张"
+  en: "Honey chicken rice for €9.90 at the Friedrichshain branch only, limited to 50 coupons"
+discountUrl: "https://www.pinwo.de/zh/coupon/advent-2026-lu-kitchen-fhain"
