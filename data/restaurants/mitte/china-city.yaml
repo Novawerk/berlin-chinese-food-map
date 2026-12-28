@@ -17,3 +17,9 @@ editorialNote:
   zh: 市中心｜大型酒楼｜圆桌聚餐
   en: ""
 placeId: ChIJuaSEd9dRqEcRq8v0nGdJwiM
+
+hasDiscount: true
+discountInfo:
+  zh: "凭券享9折"
+  en: "10% off with a coupon"
+discountUrl: "https://www.pinwo.de/zh/coupon/advent-2026-china-city"
